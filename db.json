@@ -1,0 +1,283 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nomeCompleto": "Ana Silva",
+      "email": "ana@email.com",
+      "senhaHash": "hash123",
+      "dataCadastro": "2024-01-15",
+      "tipo": "aluno"
+    },
+    {
+      "id": "2",
+      "nomeCompleto": "Carlos Souza",
+      "email": "carlos@email.com",
+      "senhaHash": "hash456",
+      "dataCadastro": "2024-02-10",
+      "tipo": "instrutor"
+    },
+    {
+      "nomeCompleto": "Guilherme Facchini",
+      "email": "guilherme@email.com",
+      "senhaHash": "123456",
+      "dataCadastro": "2026-06-06",
+      "tipo": "admin",
+      "id": "8JGeqkhnT5g"
+    },
+    {
+      "nomeCompleto": "Daniel ",
+      "email": "devtechedu@email.com",
+      "senhaHash": "123456",
+      "dataCadastro": "2026-06-06",
+      "tipo": "instrutor",
+      "id": "8ylQBrSb3_c"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Tecnologia",
+      "descricao": "Cursos de programação e TI"
+    },
+    {
+      "id": "2",
+      "nome": "Design",
+      "descricao": "UI/UX e design gráfico"
+    },
+    {
+      "id": "3",
+      "nome": "Negócios",
+      "descricao": "Gestão, empreendedorismo e finanças"
+    },
+    {
+      "nome": "Matemática",
+      "descricao": "Cursos de Exatas",
+      "id": "D-jNbSqDAz4"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "1",
+      "titulo": "React do Zero ao Avançado",
+      "descricao": "Aprenda React com TypeScript",
+      "idInstrutor": 2,
+      "idCategoria": 1,
+      "nivel": "Intermediário",
+      "dataPublicacao": "2024-03-01",
+      "totalAulas": 45,
+      "totalHoras": 20
+    },
+    {
+      "id": "2",
+      "titulo": "UI/UX com Figma",
+      "descricao": "Design de interfaces modernas",
+      "idInstrutor": 2,
+      "idCategoria": 2,
+      "nivel": "Iniciante",
+      "dataPublicacao": "2024-04-15",
+      "totalAulas": 30,
+      "totalHoras": 12
+    },
+    {
+      "titulo": "MergeSort",
+      "descricao": "Aprender a implementar o algoritmo MergeSort!",
+      "idInstrutor": 2,
+      "idCategoria": 1,
+      "nivel": "Iniciante",
+      "dataPublicacao": "2025-03-10",
+      "totalAulas": 5,
+      "totalHoras": 25,
+      "id": "dQ__SbXGdkE"
+    }
+  ],
+  "modulos": [
+    {
+      "idCurso": 1,
+      "titulo": "Fundamentos do React",
+      "ordem": 1,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "idCurso": 1,
+      "titulo": "Hooks e Context API",
+      "ordem": 2
+    },
+    {
+      "id": "3",
+      "idCurso": 2,
+      "titulo": "Introdução ao Figma",
+      "ordem": 1
+    },
+    {
+      "idCurso": null,
+      "titulo": "Ordenação geral",
+      "ordem": 1,
+      "id": "UoWB6OOyqms"
+    }
+  ],
+  "aulas": [
+    {
+      "id": "1",
+      "idModulo": 1,
+      "titulo": "O que é React?",
+      "tipoConteudo": "Vídeo",
+      "urlConteudo": "https://youtube.com/watch?v=1",
+      "duracaoMinutos": 15,
+      "ordem": 1
+    },
+    {
+      "id": "2",
+      "idModulo": 1,
+      "titulo": "JSX e Componentes",
+      "tipoConteudo": "Vídeo",
+      "urlConteudo": "https://youtube.com/watch?v=2",
+      "duracaoMinutos": 20,
+      "ordem": 2
+    },
+    {
+      "id": "3",
+      "idModulo": 2,
+      "titulo": "useState e useEffect",
+      "tipoConteudo": "Vídeo",
+      "urlConteudo": "https://youtube.com/watch?v=3",
+      "duracaoMinutos": 25,
+      "ordem": 1
+    }
+  ],
+  "matriculas": [
+    {
+      "id": "1",
+      "idUsuario": 1,
+      "idCurso": 1,
+      "dataMatricula": "2024-05-01",
+      "dataConclusao": null
+    }
+  ],
+  "progressoAulas": [
+    {
+      "idUsuario": 1,
+      "idAula": 1,
+      "dataConclusao": "2024-05-02",
+      "status": "Concluído",
+      "id": "zuUMsKZuzTc"
+    },
+    {
+      "idUsuario": null,
+      "idAula": 1,
+      "dataConclusao": "2026-06-06",
+      "status": "Concluído",
+      "id": "KRJfnAkE48I"
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": "1",
+      "idUsuario": 1,
+      "idCurso": 1,
+      "nota": 5,
+      "comentario": "Excelente curso!",
+      "dataAvaliacao": "2024-06-01"
+    }
+  ],
+  "trilhas": [
+    {
+      "id": "1",
+      "titulo": "Desenvolvedor Full Stack",
+      "descricao": "Trilha completa para se tornar full stack",
+      "idCategoria": 1
+    }
+  ],
+  "trilhasCursos": [
+    {
+      "idTrilha": 1,
+      "idCurso": 1,
+      "ordem": 1,
+      "id": "JhS3WKuoFxA"
+    }
+  ],
+  "certificados": [
+    {
+      "id": "1",
+      "idUsuario": 1,
+      "idCurso": 1,
+      "idTrilha": null,
+      "codigoVerificacao": "CERT-2024-001",
+      "dataEmissao": "2024-06-15"
+    },
+    {
+      "idUsuario": 1,
+      "idCurso": 1,
+      "idTrilha": null,
+      "codigoVerificacao": "CERT-1780776746384",
+      "dataEmissao": "2026-06-06",
+      "id": "UtUEtOGcTSo"
+    },
+    {
+      "idUsuario": 1,
+      "idCurso": 1,
+      "idTrilha": null,
+      "codigoVerificacao": "CERT-1780776754457",
+      "dataEmissao": "2026-06-06",
+      "id": "jbejdsqjdtM"
+    }
+  ],
+  "planos": [
+    {
+      "nome": "Básico",
+      "descricao": "Acesso a cursos selecionados",
+      "preco": 50.9,
+      "duracaoMeses": 1,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nome": "Pro",
+      "descricao": "Acesso ilimitado a todos os cursos",
+      "preco": 89.9,
+      "duracaoMeses": 1
+    },
+    {
+      "id": "3",
+      "nome": "Anual",
+      "descricao": "Acesso completo com desconto",
+      "preco": 699.9,
+      "duracaoMeses": 12
+    }
+  ],
+  "assinaturas": [
+    {
+      "id": "1",
+      "idUsuario": 1,
+      "idPlano": 2,
+      "dataInicio": "2024-05-01",
+      "dataFim": "2024-06-01"
+    },
+    {
+      "idUsuario": 1,
+      "idPlano": "1",
+      "dataInicio": "2026-06-06",
+      "dataFim": "2026-07-06",
+      "id": "GlMAsl-DLdk"
+    }
+  ],
+  "pagamentos": [
+    {
+      "id": "1",
+      "idAssinatura": 1,
+      "valorPago": 89.9,
+      "dataPagamento": "2024-05-01",
+      "metodoPagamento": "Cartão de Crédito",
+      "idTransacaoGateway": "TXN-12345"
+    },
+    {
+      "idAssinatura": "GlMAsl-DLdk",
+      "valorPago": 50.9,
+      "dataPagamento": "2026-06-06",
+      "metodoPagamento": "Cartão de Crédito",
+      "idTransacaoGateway": "TXN-1780776920273",
+      "id": "zxmh14jcnaA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
